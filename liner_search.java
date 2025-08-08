@@ -10,7 +10,7 @@ public class liner_search {
 
         }
         else {
-            System.out.println("thrget element not found");
+            System.out.println("target element not found");
         }
     }
 
